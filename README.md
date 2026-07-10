@@ -1,2 +1,2 @@
 # expense2
-Hello from feature 2
+Hello from  featureB
