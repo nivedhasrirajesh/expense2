@@ -1,2 +1,2 @@
 # expense2
-Hello World
+Hello from feature 2
